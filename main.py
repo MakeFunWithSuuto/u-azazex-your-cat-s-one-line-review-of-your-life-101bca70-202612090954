@@ -1,6 +1,6 @@
 import os
 
-LINE = "You quit a $92k job to \"work from home\", so now I get six meals a day and a heated keyboard. Finally, a career move I endorse. Five stars. Do not get rehired."
+LINE = "You quit your $92k job to \"find yourself.\" I found you first: warm, horizontal, two metres from the treat drawer. Five stars. Please never find anything else."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w") as f:
